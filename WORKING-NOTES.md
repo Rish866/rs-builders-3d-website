@@ -53,3 +53,26 @@ site is an old http template with a misspelled contact email — the preview
 shows the jump. Phase 2: enquiry inbox + admin panel + true 360/drone hero.
 Price: to be set by user (previous speculative proposal was ₹9,999 one-time;
 a builder 3D site can command more — user decides).
+
+## v2 redo (30 Dec 2026 night) — user rejected v1 as not close to reference
+V1 flaws owned: cartoon low-poly Three.js tower, blob trees, flat sky,
+static rooms, empty-looking plan, counters 0 in screenshot, phone CTA
+covered by HUD. V2 replaces the visual engine with photoreal AI concept
+renders (Muse image generation, original assets, zero spend):
+- assets/concept/tower-golden.jpg + tower-night.jpg (same composition,
+  night edited from golden) + tower-afternoon.jpg (brightened variant)
+  → hero pick-your-hour crossfade, drag pan, reveal veil intro, grain.
+- assets/concept/dollhouse.jpg → "Open this home" furnished dollhouse.
+- assets/concept/room-{living,kitchen,bedroom,bathroom}.jpg (cropped
+  from one generated 2x2 grid) → drag look-around room scenes.
+ALL concept renders labelled "Concept render / Concept 3D Visualisation"
+on hero chip, HUD, stage chip, room captions and footer. Never presented
+as RS Exotica real photos. Real gallery photos stay in project cards,
+gallery and real lobby/gym room options, labelled "Real photo".
+Named residence pattern (Residence 12A) follows reference structure with
+our own naming from selected floor. Static SVG plans in HTML (visible
+without JS), counters carry final numbers in markup, phone HUD stacked
+above call bar. Screenshot-iterated 3+ rounds phone+desktop+tour+rooms.
+Reference bars: Alagappan Sky Gardens reel + @design.techie Lake Vista
+reel (Higgsfield renders + Claude presentation; ours = Muse renders +
+Muse presentation, original assets/copy only).
